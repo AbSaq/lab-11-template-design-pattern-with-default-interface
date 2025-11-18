@@ -1,8 +1,8 @@
 *.class
 bin/
+out/
 .idea/
 .mtj.tmp/
-*.class
 *.jar
 *.war
 *.ear

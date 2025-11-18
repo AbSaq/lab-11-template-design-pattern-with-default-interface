@@ -1,14 +1,14 @@
-public abstract class Order {
+public interface Order {
 
-    public final void placeOrder() {
+    default void placeOrder() {
         verifyOrder();
         processOrder();
         confirmOrder();
     }
 
-    abstract void verifyOrder();
+    void verifyOrder();
 
-    abstract void processOrder();
+    void processOrder();
 
-    abstract void confirmOrder();
+    void confirmOrder();
 }
